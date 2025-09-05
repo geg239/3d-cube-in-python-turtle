@@ -5,7 +5,7 @@ time
 pyautogui
 subprocess
 threading
-
+you can delete all pyautogui functions and library because at the momment that project doesn't need it.
 
 
 
