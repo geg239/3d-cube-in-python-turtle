@@ -5,9 +5,8 @@ time
 pyautogui
 subprocess
 threading
+
 you can delete all pyautogui functions and library because at the momment that project doesn't need it.
-
-
 
 
 3d-cube in python library turtle with 3 rotate directons x,y,z 
